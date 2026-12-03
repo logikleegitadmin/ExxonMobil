@@ -9,11 +9,7 @@
       "id": "rock-entity-search-result_app-entity-discovery_thing_emspiritem_uiConfig",
       "name": "rock-entity-search-result_app-entity-discovery_thing_emspiritem",
       "type": "uiConfig",
-      "properties": {
-        "modifiedService": "configurationManageService",
-        "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "modifiedDate": "2026-11-12T02:08:33.211-0600"
-      },
+      "properties": {},
       "data": {
         "contexts": [
           {
@@ -27,7 +23,29 @@
               "config": {
                 "gridConfig": {
                   "itemConfig": {
+                    "sort": {
+                      "default": [
+                        { "field": "emattrno", "sortType": "desc" }
+                      ]
+                    },
                     "fields": {
+                      "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "typeExternalName": {
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
                       "emattrno": {
                         "name": "emattrno",
                         "header": "No",
@@ -37,11 +55,34 @@
                         "editable": false,
                         "linkTemplate": "entity-manage?id={id}&type={type}"
                       },
+                      "emattrproject": {
+                        "name": "emattrproject",
+                        "header": "Project",
+                        "displaySequence": 12,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false,
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattrsubproject": {
+                        "name": "emattrsubproject",
+                        "header": "Sub Project",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrsupplier": {
+                        "name": "emattrsupplier",
+                        "header": "Supplier",
+                        "displaySequence": 21,
+                        "visible": true,
+                        "sortable": true
+                      },
                       "emattrspirdescription": {
                         "name": "emattrspirdescription",
                         "header": "SPIR Description",
                         "displaySequence": 20,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "linkTemplate": "entity-manage?id={id}&type={type}"
                       },
@@ -49,12 +90,27 @@
                         "name": "emattroempn",
                         "header": "OEM P/N",
                         "displaySequence": 15,
+                        "visible": false,
+                        "sortable": true
+                      },
+                      "emattroemnumber": {
+                        "name": "emattroemnumber",
+                        "header": "OEM P/N",
+                        "displaySequence": 22,
                         "visible": true,
                         "sortable": true
                       },
                       "emattrsupplierpn": {
                         "name": "emattrsupplierpn",
                         "header": "Supplier P/N",
+                        "displaySequence": 25,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrpricevaliditydate": {
+                        "name": "emattrpricevaliditydate",
+                        "header": "Price Validity Date",
                         "displaySequence": 25,
                         "visible": true,
                         "sortable": true,
@@ -71,7 +127,7 @@
                         "name": "emattrequipmenttag",
                         "header": "Equipment Tag",
                         "displaySequence": 35,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true
                       },
                       "emattrleadtimedays": {
@@ -86,7 +142,7 @@
                         "name": "emattrinstlqtyspir",
                         "header": "Installation Qty (SPIR)",
                         "displaySequence": 45,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -94,7 +150,7 @@
                         "name": "emattr2yrcapoes",
                         "header": "2YR/CAP (OES)",
                         "displaySequence": 50,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -102,7 +158,7 @@
                         "name": "emattr2yrcapepcsme",
                         "header": "2YR/CAP (EPC SME)",
                         "displaySequence": 55,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -110,7 +166,7 @@
                         "name": "emattr2yrcapemsme",
                         "header": "2YR/CAP (EM SME)",
                         "displaySequence": 60,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -118,7 +174,7 @@
                         "name": "emattr2yrcapspt",
                         "header": "2YR/CAP (SPT)",
                         "displaySequence": 65,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -126,7 +182,7 @@
                         "name": "emattrcsuoes",
                         "header": "C/SU (OES)",
                         "displaySequence": 70,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -134,7 +190,7 @@
                         "name": "emattrcsuepcsme",
                         "header": "C/SU (EPC SME)",
                         "displaySequence": 75,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -142,7 +198,7 @@
                         "name": "emattrcsuemsme",
                         "header": "C/SU (EM SME)",
                         "displaySequence": 80,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -150,7 +206,7 @@
                         "name": "emattrcsuspt",
                         "header": "C/SU (SPT)",
                         "displaySequence": 85,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -158,7 +214,7 @@
                         "name": "emattrspiritemunitpriceusd",
                         "header": "Unit Price (USD)",
                         "displaySequence": 90,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -182,7 +238,7 @@
                         "name": "emattreqmtcf",
                         "header": "Equipment CF",
                         "displaySequence": 110,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -190,7 +246,7 @@
                         "name": "emattrisbrownfield",
                         "header": "Is Brown Field",
                         "displaySequence": 115,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },
@@ -202,13 +258,7 @@
                         "sortable": false,
                         "editable": true
                       },
-                      "emattrsupplier": {
-                        "visible": false
-                      },
                       "emattrstatus": {
-                        "visible": false
-                      },
-                      "emattrpricevaliditydate": {
                         "visible": false
                       },
                       "emattrdescription": {
@@ -221,7 +271,7 @@
                         "name": "emattrcreaterspl",
                         "header": "Create RSPL",
                         "displaySequence": 125,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true,
                         "editable": true
                       },

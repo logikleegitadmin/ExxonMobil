@@ -10,9 +10,6 @@
       "name": "rock-entity-search-result_app-entity-discovery_thing_emspir",
       "type": "uiConfig",
       "properties": {
-        "modifiedService": "configurationManageService",
-        "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "modifiedDate": "2026-11-12T01:58:18.072-0600"
       },
       "data": {
         "contexts": [
@@ -27,23 +24,37 @@
               "config": {
                 "gridConfig": {
                   "itemConfig": {
+                    "sort": {
+                      "default": [
+                        {
+                          "field": "emattrcreateddate",
+                          "sortType": "desc"
+                        },
+                        { "field": "emattrspir", "sortType": "desc" }
+                      ]
+                    },
                     "fields": {
+                        "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
                       "typeExternalName": {
-                        "visible": false
-                      },
-                      "entityTypeIcon": {
-                        "visible": false
-                      },
-                      "id": {
-                        "visible": false
-                      },
-                      "name": {
-                        "visible": false
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
                       },
                       "emattrspir": {
                         "name": "emattrspir",
                         "header": "SPIR #",
-                        "displaySequence": 10,
+                        "displaySequence": 5,
                         "visible": true,
                         "sortable": true,
                         "editable": false,
@@ -58,8 +69,8 @@
                       },
                       "emattrcreateddate": {
                         "name": "emattrcreateddate",
-                        "header": "SPIR Date",
-                        "displaySequence": 33,
+                        "header": "Created Date",
+                        "displaySequence": 25,
                         "visible": true,
                         "sortable": true,
                         "editable": false
@@ -67,8 +78,8 @@
                       "emattrpricevaliditydate": {
                         "name": "emattrpricevaliditydate",
                         "header": "Price Validity Date",
-                        "displaySequence": 35,
-                        "visible": true,
+                        "displaySequence": 30,
+                        "visible": false,
                         "sortable": true,
                         "editable": false
                       },
@@ -133,7 +144,7 @@
                         "name": "emattrprice",
                         "header": "Price",
                         "displaySequence": 26,
-                        "visible": true,
+                        "visible": false,
                         "sortable": true
                       },
                       "emattrsupplier": {

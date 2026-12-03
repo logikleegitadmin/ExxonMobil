@@ -1,0 +1,180 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result_app-entity-discovery_thing_emrspl_uiConfig",
+      "name": "rock-entity-search-result_app-entity-discovery_thing_emrspl",
+      "type": "uiConfig",
+      "properties": {},
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "app": "app-entity-discovery",
+              "component": "rock-entity-search-result",
+              "domain": "thing",
+              "entityType": "emrspl"
+            },
+            "jsonData": {
+              "config": {
+                "gridConfig": {
+                  "itemConfig": {
+                    "sort": {
+                      "default": [
+                        {
+                          "field": "emattrcreateddate",
+                          "sortType": "desc"
+                        },
+                        {
+                          "field": "emattrrspl",
+                          "sortType": "desc"
+                        }
+                      ]
+                    },
+                    "fields": {
+                      "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "typeExternalName": {
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "emattrrspl": {
+                        "name": "emattrrspl",
+                        "header": "RSPL #",
+                        "displaySequence": 10,
+                        "visible": true,
+                        "editable": false,
+                        "linkTemplate": "entity-manage?id={id}&type={type}",
+                        "sortable": true
+                      },
+                      "emattrproject": {
+                        "name": "emattrproject",
+                        "header": "Project",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrsubproject": {
+                        "name": "emattrsubproject",
+                        "header": "Sub Project",
+                        "displaySequence": 20,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrsupplier": {
+                        "name": "emattrsupplier",
+                        "header": "Supplier",
+                        "displaySequence": 25,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrpackagedescription": {
+                        "name": "emattrpackagedescription",
+                        "header": "Pkg Description",
+                        "displaySequence": 30,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrequipmentpo": {
+                        "name": "emattrequipmentpo",
+                        "header": "Eqmt PO #",
+                        "displaySequence": 35,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrpricevaliditydate": {
+                        "name": "emattrpricevaliditydate",
+                        "header": "Price Validity Date",
+                        "displaySequence": 40,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrrspltransitionstatus": {
+                        "name": "emattrrspltransitionstatus",
+                        "header": "RSPL Transition Status",
+                        "displaySequence": 45,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrrsplstatus": {
+                        "name": "emattrrsplstatus",
+                        "header": "RSPL Status",
+                        "displaySequence": 50,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrrspldate": {
+                        "name": "emattrrspldate",
+                        "header": "RSPL Date",
+                        "displaySequence": 55,
+                        "visible": false,
+                        "sortable": true
+                      },
+                      "emattrcreateddate": {
+                        "name": "emattrcreateddate",
+                        "header": "RSPL Date",
+                        "displaySequence": 55,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrrsplsystemkey": {
+                        "name": "emattrrsplsystemkey",
+                        "header": "RSPL System Key",
+                        "displaySequence": 60,
+                        "visible": true
+                      },
+                      "emattrcomments": {
+                        "name": "emattrcomments",
+                        "header": "Comments",
+                        "displaySequence": 65,
+                        "visible": true,
+                        "editable": true
+                      }
+                    }
+                  },
+                  "viewConfig": {
+                    "toolbarConfig": {
+                      "buttonItems": {
+                        "basic": {
+                          "buttons": {
+                            "save": {
+                              "visible": true
+                            },
+                            "refresh": {
+                              "visible": true
+                            },
+                            "revert": {
+                              "visible": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "readOnly": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
