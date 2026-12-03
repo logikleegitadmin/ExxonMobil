@@ -10,9 +10,7 @@
       "name": "rock-entity-search-result_thing_emrspllineitem",
       "type": "uiConfig",
       "properties": {
-        "modifiedService": "configurationManageService",
-        "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "modifiedDate": "2026-11-12T01:48:50.353-0600"
+
       },
       "data": {
         "contexts": [
@@ -26,11 +24,33 @@
               "config": {
                 "gridConfig": {
                   "itemConfig": {
+                    "sort": {
+                      "default": [
+                        { "field": "emattrno", "sortType": "desc" }
+                      ]
+                    },
                     "fields": {
+                       "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "typeExternalName": {
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
                       "emattrcreateddate": {
                         "name": "emattrcreateddate",
                         "header": "Created Date",
-                        "displaySequence": 16,
+                        "displaySequence": 40,
                         "visible": true,
                         "sortable": true,
                         "editable": false
@@ -93,6 +113,14 @@
                         "sortable": true,
                         "editable": false,
                         "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattrsupplier": {
+                        "name": "emattrsupplier",
+                        "header": "Supplier",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
                       },
                       "emattroemnumber": {
                         "name": "emattroemnumber",

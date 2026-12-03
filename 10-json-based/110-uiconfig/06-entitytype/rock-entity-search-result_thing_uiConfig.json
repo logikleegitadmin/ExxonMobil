@@ -1,0 +1,116 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result_thing_uiConfig",
+      "name": "rock-entity-search-result_thing",
+      "type": "uiConfig",
+      "properties": {
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "component": "rock-entity-search-result",
+              "domain": "thing"
+            },
+            "jsonData": {
+              "config": {
+                "gridConfig": {
+                  "itemConfig": {
+                    "fields": {
+                      "emattrdescription": {
+                        "name": "emattrdescription",
+                        "header": "Description",
+                        "displaySequence": 30,
+                        "visible": false,
+                        "sortable": true
+                      },
+                      "emattrproject": {
+                        "name": "emattrproject",
+                        "header": "Project",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrsubproject": {
+                        "name": "emattrsubproject",
+                        "header": "Sub Project",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrsupplier": {
+                        "name": "emattrsupplier",
+                        "header": "Supplier",
+                        "displaySequence": 20,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrcreateddate": {
+                        "name": "emattrcreateddate",
+                        "header": "Created Date",
+                        "displaySequence": 25,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrcomments": {
+                        "name": "emattrcomments",
+                        "header": "Comments",
+                        "displaySequence": 60,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": true
+                      },
+                      "id": {
+                        "visible": false,
+                        "displaySequence": 1
+                      },
+                      "name": {
+                        "visible": true,
+                        "displaySequence": 10,
+                        "linkTemplate": "entity-manage?id={id}&type={type}",
+                        "sortable": true,
+                        "header": "name"
+                      },
+                      "typeExternalName": {
+                        "visible": true,
+                        "displaySequence": 5
+                      }
+                    }
+                  },
+                  "viewConfig": {
+                    "toolbarConfig": {
+                      "buttonItems": {
+                        "basic": {
+                          "buttons": {
+                            "save": {
+                              "visible": true
+                            },
+                            "refresh": {
+                              "visible": true
+                            },
+                            "revert": {
+                              "visible": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "readOnly": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
