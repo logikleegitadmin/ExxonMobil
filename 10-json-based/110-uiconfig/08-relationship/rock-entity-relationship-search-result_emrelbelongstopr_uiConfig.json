@@ -15,8 +15,8 @@
         "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-10-22T06:29:53.459-0500",
-        "modifiedDate": "2026-10-22T06:29:53.459-0500"
+        "createdDate": "2026-11-17T05:14:34.676-0600",
+        "modifiedDate": "2026-11-17T05:14:34.676-0600"
       },
       "data": {
         "contexts": [
@@ -48,45 +48,43 @@
                         "sortable": true,
                         "isRelatedEntityAttribute": true
                       },
-                      "emattrpo": {
-                        "filterable": false,
-                        "visible": true,
-                        "editable": false,
-                        "displaySequence": 71,
-                        "name": "emattrpo",
-                        "header": "",
-                        "readOnly": true,
-                        "sortable": true,
-                        "isRelatedEntityAttribute": true
-                      },
-                      "emattrpodate": {
-                        "filterable": false,
-                        "visible": true,
-                        "editable": false,
-                        "displaySequence": 72,
-                        "name": "emattrpodate",
-                        "header": "",
-                        "readOnly": true,
-                        "sortable": true,
-                        "isRelatedEntityAttribute": true
-                      },
                       "emattrprtype": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 73,
+                        "displaySequence": 71,
                         "name": "emattrprtype",
                         "header": "",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true
                       },
-                      "emattrsupplier": {
+                      "emattrprdate": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
                         "displaySequence": 72,
-                        "name": "emattrsupplier",
+                        "name": "emattrprdate",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrprpritemstatus": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 73,
+                        "name": "emattrprpritemstatus",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrprapprovaldate": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 74,
+                        "name": "emattrprapprovaldate",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true
@@ -95,7 +93,7 @@
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 73,
+                        "displaySequence": 75,
                         "name": "emattrrequisition",
                         "readOnly": true,
                         "sortable": true,
@@ -105,7 +103,7 @@
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 75,
+                        "displaySequence": 76,
                         "name": "emattrrequisitiondate",
                         "readOnly": true,
                         "sortable": true,
@@ -115,7 +113,7 @@
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 76,
+                        "displaySequence": 77,
                         "name": "emattrspir",
                         "readOnly": true,
                         "sortable": true,
@@ -123,20 +121,113 @@
                       },
                       "emattrspirstatus": {
                         "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 78,
+                        "name": "emattrspirstatus",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrspirspiritemstatus": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 79,
+                        "name": "emattrspirspiritemstatus",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpo": {
+                        "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 76,
-                        "name": "emattrspirstatus",
+                        "displaySequence": 81,
+                        "name": "emattrpo",
+                        "header": "",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrequipmentpo": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 82,
+                        "name": "emattrequipmentpo",
+                        "header": "",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrporeferenceno": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 83,
+                        "name": "emattrporeferenceno",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpodate": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 84,
+                        "name": "emattrpodate",
+                        "header": "",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrsupplier": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 85,
+                        "name": "emattrsupplier",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrusdfactor": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 86,
+                        "name": "emattrusdfactor",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrcontroltotal": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 87,
+                        "name": "emattrcontroltotal",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true
                       },
                       "emattrequipmenttag": {
                         "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 88,
+                        "name": "emattrequipmenttag",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrcomments": {
+                        "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 76,
-                        "name": "emattrequipmenttag",
+                        "displaySequence": 90,
+                        "name": "emattrcomments",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true
@@ -170,78 +261,328 @@
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true,
-                        "header": "No"
+                        "header": "PR Line Item No",
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
                       },
-                      "emattroempn": {
+                      "emattrprpritemstatus": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 104,
+                        "name": "emattrprpritemstatus",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrequipmentpo": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 105,
+                        "name": "emattrequipmentpo",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattreqmtdwg": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 106,
+                        "name": "emattreqmtdwg",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrmmnumber": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 101,
+                        "displaySequence": 107,
+                        "name": "emattrmmnumber",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattroempartshorttextdescription": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 108,
+                        "name": "emattroempartshorttextdescription",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattroemname": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 109,
+                        "name": "emattroemname",
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true,
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattroemnumber": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 110,
+                        "name": "emattroemnumber",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true,
+                        "header": "OEM P/N"
+                      },
+                      "emattroempn": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 111,
                         "name": "emattroempn",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true,
                         "header": "OEM P/N"
                       },
-                      "emattroemname": {
+                      "emattroemmodel": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
-                        "displaySequence": 104,
-                        "name": "emattroemname",
-                        "header": "OEM",
+                        "displaySequence": 112,
+                        "name": "emattroemmodel",
+                        "readOnly": true,
                         "sortable": true,
-                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrsupplierpn": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 113,
+                        "name": "emattrsupplierpn",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrrepairable": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 114,
+                        "name": "emattrrepairable",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrsupplier": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 115,
+                        "name": "emattrsupplier",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrbuyingsupplier": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 116,
+                        "name": "emattrbuyingsupplier",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrsuppliertag": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 117,
+                        "name": "emattrsuppliertag",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrspirqty": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 118,
+                        "name": "emattrspirqty",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
                       },
                       "emattrprqty": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 105,
+                        "displaySequence": 119,
                         "name": "emattrprqty",
                         "readOnly": true,
                         "sortable": true,
-                        "isRelatedEntityAttribute": true,
-                        "header": "Qty"
+                        "isRelatedEntityAttribute": true
                       },
                       "emattruom": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 106,
+                        "displaySequence": 120,
                         "name": "emattruom",
                         "readOnly": true,
                         "sortable": true,
-                        "isRelatedEntityAttribute": true,
-                        "header": "Unit"
+                        "isRelatedEntityAttribute": true
                       },
-                      "emattrpriceperunit": {
+                      "emattrinstalledqty": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 121,
+                        "name": "emattrinstalledqty",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrshippedoes": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 122,
+                        "name": "emattrshippedoes",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrshippedff": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 123,
+                        "name": "emattrshippedff",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrreceivedff": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 124,
+                        "name": "emattrreceivedff",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrunitpriceusd": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 107,
+                        "displaySequence": 125,
+                        "name": "emattrunitpriceusd",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpriceperunit": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 126,
                         "name": "emattrpriceperunit",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true,
-                        "header": "Init Price (USD)"
+                        "header": "Vendor Unit Price"
                       },
                       "emattrcurrency": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
-                        "displaySequence": 108,
+                        "displaySequence": 127,
                         "name": "emattrcurrency",
                         "readOnly": true,
                         "sortable": true,
                         "isRelatedEntityAttribute": true,
-                        "header": "Extended Price (USD)"
+                        "header": "Vendor Currency"
+                      },
+                      "emattrextprice": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 128,
+                        "name": "emattrextprice",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrextdpriceusd": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 129,
+                        "name": "emattrextdpriceusd",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrextpricetwoy": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 130,
+                        "name": "emattrextpricetwoy",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrextpricecomsu": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 131,
+                        "name": "emattrextpricecomsu",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrgrandtotal": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 132,
+                        "name": "emattrgrandtotal",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpricevaliditydate": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 133,
+                        "name": "emattrpricevaliditydate",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrdeliverydays": {
+                        "filterable": false,
+                        "visible": false,
+                        "editable": false,
+                        "displaySequence": 134,
+                        "name": "emattrdeliverydays",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
                       },
                       "emattrcomments": {
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 109,
+                        "displaySequence": 135,
                         "name": "emattrcomments",
                         "readOnly": true,
                         "sortable": true,

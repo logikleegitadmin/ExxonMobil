@@ -1,0 +1,40 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "app-repository_grmapp_arm_uiConfig",
+      "name": "app-repository_grmapp_arm",
+      "type": "uiConfig",
+      "properties": {
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-12-11T04:03:49.811-0600",
+        "modifiedDate": "2026-12-11T04:03:49.811-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "addOnApp": "grmapp",
+              "component": "app-repository"
+            },
+            "jsonData": {
+              "config": {
+                "arm-review-results": {
+                  "enabled": true,
+                  "visible": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

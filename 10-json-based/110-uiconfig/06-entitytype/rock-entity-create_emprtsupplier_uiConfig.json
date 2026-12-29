@@ -1,0 +1,57 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-create_emprtsupplier_uiConfig",
+      "name": "rock-entity-create_emprtsupplier",
+      "type": "uiConfig",
+      "properties": {
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedDate": "2026-12-25T05:24:21.489-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "component": "rock-entity-create",
+              "entityType": "emprtsupplier"
+            },
+            "jsonData": {
+              "config": {
+                "properties": {
+                  "attributeNames": [
+                    "prtattrallothersubproject",
+                    "prtattrsupplierfaxno",
+                    "prtattrsubproject",
+                    "prtattrsupplierphoneno",
+                    "prtattrsuppliercontact",
+                    "prtattraddress3",
+                    "prtattrcontactphoneno",
+                    "prtattraddress2",
+                    "prtattrproject",
+                    "prtattrsuppliername",
+                    "prtattrzip",
+                    "prtattrsupplieremailaddress",
+                    "prtattrsupplieraddress",
+                    "prtattrstate",
+                    "prtattrcountry",
+                    "prtattrcity",
+                    "prtattrorganization",
+                    "prtattrcontactemail",
+                    "prtattrvendornumber",
+                    "prtattrporemovetrigger"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

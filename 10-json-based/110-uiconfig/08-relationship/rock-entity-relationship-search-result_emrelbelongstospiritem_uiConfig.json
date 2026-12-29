@@ -11,8 +11,8 @@
       "type": "uiConfig",
       "properties": {
         "modifiedService": "configurationManageService",
-        "modifiedBy": "{{TENANT}}.systemadmin@syndigo.com_user",
-        "modifiedDate": "2026-11-12T05:22:22.729-0600"
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedDate": "2026-11-18T04:53:29.665-0600"
       },
       "data": {
         "contexts": [
@@ -793,6 +793,9 @@
                         "header": "Supplier Drawing Number",
                         "sortable": true,
                         "isRelatedEntityAttribute": true
+                      },
+                      "name": {
+                        "visible": false
                       }
                     }
                   }

@@ -1,0 +1,83 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result_party_emprtdraftsupplier_uiConfig",
+      "name": "rock-entity-search-result_party_emprtdraftsupplier",
+      "type": "uiConfig",
+      "properties": {
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedDate": "2026-12-14T06:34:06.729-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "component": "rock-entity-search-result",
+              "domain": "party",
+              "entityType": "emprtdraftsupplier"
+            },
+            "jsonData": {
+              "config": {
+                "gridConfig": {
+                  "itemConfig": {
+                    "fields": {
+                      "prtattrsuppliername": {
+                        "visible": true,
+                        "displaySequence": 10
+                      },
+                      "prtattrsubproject": {
+                        "visible": true,
+                        "displaySequence": 25
+                      },
+                      "prtattrproject": {
+                        "visible": true,
+                        "displaySequence": 20
+                      },
+                      "prtattrorganization": {
+                        "visible": true,
+                        "displaySequence": 15
+                      },
+                      "prtattrallothersubproject": {
+                        "visible": true,
+                        "displaySequence": 30
+                      },
+                      "id": {
+                        "visible": false
+                      },
+                      "typeExternalName": {
+                        "visible": false
+                      },
+                      "grmstate": {
+                        "name": "grmstate",
+                        "header": "GRM State",
+                        "displaySequence": 11,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "grmprocessstate": {
+                        "name": "grmprocessstate",
+                        "header": "GRPM Process State",
+                        "displaySequence": 12,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      }
+                    }
+                  },
+                  "viewConfig": {}
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

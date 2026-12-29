@@ -10,13 +10,9 @@
       "name": "global-settings_systemadmin",
       "type": "uiConfig",
       "properties": {
-        "buildVersion": "1.138.0.2039",
-        "createdService": "configurationManageService",
-        "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-10-22T06:29:53.622-0500",
-        "modifiedDate": "2026-10-22T06:29:53.622-0500"
+        "modifiedDate": "2026-12-09T03:32:11.663-0600"
       },
       "data": {
         "contexts": [
@@ -42,7 +38,9 @@
                       "emspiritem",
                       "emprlineitem",
                       "emplantitem",
-                      "embillofmaterials"
+                      "embillofmaterials",
+                      "emprtequipmentpo",
+                      "emsubprojecttarget"
                     ]
                   }
                 },

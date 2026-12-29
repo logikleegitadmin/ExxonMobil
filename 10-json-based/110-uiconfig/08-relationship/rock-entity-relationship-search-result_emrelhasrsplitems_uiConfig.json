@@ -10,9 +10,13 @@
       "name": "rock-entity-relationship-search-result_emrelhasrsplitems",
       "type": "uiConfig",
       "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
-        "modifiedBy": "{{TENANT}}.systemadmin@syndigo.com_user",
-        "modifiedDate": "2026-11-12T22:57:42.318-0600"
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-12-10T05:02:37.350-0600",
+        "modifiedDate": "2026-12-10T05:02:37.350-0600"
       },
       "data": {
         "contexts": [
@@ -63,7 +67,7 @@
                       },
                       "emattrcreateddate": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 35,
                         "name": "emattrcreateddate",
@@ -183,7 +187,7 @@
                       },
                       "emattrcreateddate": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 10,
                         "name": "emattrcreateddate",
@@ -199,7 +203,8 @@
                         "name": "emattroempartshorttextdescription",
                         "header": "OEM Short Text Description",
                         "sortable": true,
-                        "isRelatedEntityAttribute": true
+                        "isRelatedEntityAttribute": true,
+                        "width": 400
                       },
                       "emattroemname": {
                         "filterable": false,
@@ -234,7 +239,7 @@
                       },
                       "emattroemmodel": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 35,
                         "name": "emattroemmodel",
@@ -252,19 +257,9 @@
                         "sortable": true,
                         "isRelatedEntityAttribute": true
                       },
-                      "emattrcomments": {
-                        "filterable": false,
-                        "visible": true,
-                        "editable": false,
-                        "displaySequence": 45,
-                        "name": "emattrcomments",
-                        "header": "Comments",
-                        "sortable": true,
-                        "isRelatedEntityAttribute": true
-                      },
                       "emattroempartlongtextdescription": {
                         "filterable": true,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 50,
                         "name": "emattroempartlongtextdescription",
@@ -274,7 +269,7 @@
                       },
                       "emattrunitpriceusd": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 60,
                         "name": "emattrunitpriceusd",
@@ -284,7 +279,7 @@
                       },
                       "emattrinstalledqty": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 65,
                         "name": "emattrinstalledqty",
@@ -294,7 +289,7 @@
                       },
                       "emattrgrandtotal": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 67,
                         "name": "emattrgrandtotal",
@@ -304,7 +299,7 @@
                       },
                       "emattreqmtdwg": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 75,
                         "name": "emattreqmtdwg",
@@ -314,7 +309,7 @@
                       },
                       "emattrrepairable": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 90,
                         "name": "emattrrepairable",
@@ -324,7 +319,7 @@
                       },
                       "emattrtotalcsuoesqty": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 95,
                         "name": "emattrtotalcsuoesqty",
@@ -334,7 +329,7 @@
                       },
                       "emattrtotaltwoyroesqty": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 96,
                         "name": "emattrtotaltwoyroesqty",
@@ -344,7 +339,7 @@
                       },
                       "emattrtotalcapoesqty": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 97,
                         "name": "emattrtotalcapoesqty",
@@ -354,7 +349,7 @@
                       },
                       "emattrextpricecomsu": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 98,
                         "name": "emattrextpricecomsu",
@@ -364,7 +359,7 @@
                       },
                       "emattrextpricetwoy": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 99,
                         "name": "emattrextpricetwoy",
@@ -384,7 +379,7 @@
                       },
                       "emattrtotalqty": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 107,
                         "name": "emattrtotalqty",
@@ -404,7 +399,7 @@
                       },
                       "emattrmaterialserial": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 115,
                         "name": "emattrmaterialserial",
@@ -414,11 +409,21 @@
                       },
                       "emattrsupplierdwg": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": true,
                         "displaySequence": 120,
                         "name": "emattrsupplierdwg",
                         "header": "Supplier Drawing Number",
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrcomments": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 125,
+                        "name": "emattrcomments",
+                        "header": "Comments",
                         "sortable": true,
                         "isRelatedEntityAttribute": true
                       }

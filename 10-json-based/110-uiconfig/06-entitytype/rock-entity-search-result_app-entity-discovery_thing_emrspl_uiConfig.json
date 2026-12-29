@@ -9,7 +9,15 @@
       "id": "rock-entity-search-result_app-entity-discovery_thing_emrspl_uiConfig",
       "name": "rock-entity-search-result_app-entity-discovery_thing_emrspl",
       "type": "uiConfig",
-      "properties": {},
+      "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-12-11T03:55:46.053-0600",
+        "modifiedDate": "2026-12-11T03:55:46.053-0600"
+      },
       "data": {
         "contexts": [
           {

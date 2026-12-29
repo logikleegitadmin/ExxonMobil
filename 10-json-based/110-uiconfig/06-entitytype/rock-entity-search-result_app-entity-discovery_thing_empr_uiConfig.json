@@ -10,13 +10,9 @@
       "name": "rock-entity-search-result_app-entity-discovery_thing_empr",
       "type": "uiConfig",
       "properties": {
-        "buildVersion": "1.138.0.2039",
-        "createdService": "configurationManageService",
-        "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-11-05T02:32:28.679-0600",
-        "modifiedDate": "2026-11-05T02:32:28.679-0600"
+        "modifiedDate": "2026-11-17T05:47:46.449-0600"
       },
       "data": {
         "contexts": [
@@ -31,19 +27,15 @@
               "config": {
                 "gridConfig": {
                   "itemConfig": {
+                    "sort": {
+                      "default": [
+                        {
+                          "field": "emattrcreateddate",
+                          "sortType": "desc"
+                        }
+                      ]
+                    },
                     "fields": {
-                      "typeExternalName": {
-                        "visible": false
-                      },
-                      "entityTypeIcon": {
-                        "visible": false
-                      },
-                      "id": {
-                        "visible": false
-                      },
-                      "name": {
-                        "visible": false
-                      },
                       "emattrpr": {
                         "name": "emattrpr",
                         "header": "PR #",
@@ -52,6 +44,14 @@
                         "sortable": true,
                         "editable": false,
                         "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattrprdate": {
+                        "name": "emattrprdate",
+                        "header": "PR Date",
+                        "displaySequence": 13,
+                        "visible": false,
+                        "sortable": true,
+                        "editable": true
                       },
                       "emattrrequisition": {
                         "name": "emattrrequisition",
@@ -85,18 +85,10 @@
                         "sortable": true,
                         "editable": true
                       },
-                      "emattrcreateddate": {
-                        "name": "emattrcreateddate",
-                        "header": "PR Date",
-                        "displaySequence": 20,
-                        "visible": true,
-                        "sortable": true,
-                        "editable": true
-                      },
                       "emattrpricevaliditydate": {
                         "name": "emattrpricevaliditydate",
                         "header": "Price Validity Date",
-                        "displaySequence": 22,
+                        "displaySequence": 40,
                         "visible": false,
                         "sortable": true,
                         "editable": true
@@ -168,6 +160,16 @@
                         "visible": true,
                         "sortable": false,
                         "editable": false
+                      },
+                      "entityTypeIcon": {
+                        "visible": false
+                      },
+                      "typeExternalName": {
+                        "visible": false
+                      },
+                      "emattrcreateddate": {
+                        "header": "PR Date",
+                        "displaySequence": 13
                       }
                     }
                   },
