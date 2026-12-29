@@ -15,8 +15,8 @@
         "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-10-22T06:29:53.482-0500",
-        "modifiedDate": "2026-10-22T06:29:53.482-0500"
+        "createdDate": "2026-11-20T05:35:56.326-0600",
+        "modifiedDate": "2026-11-20T05:35:56.326-0600"
       },
       "data": {
         "contexts": [
@@ -35,6 +35,23 @@
                       },
                       "name": {
                         "visible": false
+                      },
+                      "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "typeExternalName": {
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 30
                       },
                       "emattrpr": {
                         "filterable": false,
@@ -74,7 +91,7 @@
                         "filterable": false,
                         "visible": true,
                         "editable": false,
-                        "displaySequence": 73,
+                        "displaySequence": 70,
                         "name": "emattrprtype",
                         "header": "",
                         "readOnly": true,
@@ -113,7 +130,7 @@
                       },
                       "emattrspir": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 76,
                         "name": "emattrspir",
@@ -123,7 +140,7 @@
                       },
                       "emattrspirstatus": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 76,
                         "name": "emattrspirstatus",
@@ -133,7 +150,7 @@
                       },
                       "emattrequipmenttag": {
                         "filterable": false,
-                        "visible": true,
+                        "visible": false,
                         "editable": false,
                         "displaySequence": 76,
                         "name": "emattrequipmenttag",
@@ -150,7 +167,104 @@
                 },
                 "upDirectionConfig": {
                   "visible": "false",
-                  "excludeNonContextual": false
+                  "excludeNonContextual": false,
+                  "gridConfig": {
+                    "visible": true,
+                    "title": "",
+                    "fields": {
+                      "id": {
+                        "visible": false
+                      },
+                      "name": {
+                        "visible": false
+                      },
+                      "entityTypeIcon": {
+                        "name": "entityTypeIcon",
+                        "iconColumn": true,
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 5
+                      },
+                      "typeExternalName": {
+                        "name": "typeExternalName",
+                        "sortable": false,
+                        "filterable": false,
+                        "isMetaDataColumn": true,
+                        "visible": false,
+                        "displaySequence": 30
+                      },
+                      "emattrspir": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 70,
+                        "name": "emattrspir",
+                        "linkTemplate": "entity-manage?id={id}&type={type}",
+                        "header": "SPIR #",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrsupplier": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 71,
+                        "name": "emattrsupplier",
+                        "header": "Supplier",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpackagedescription": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 72,
+                        "name": "emattrpackagedescription",
+                        "header": "Pkg Description",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrpricevaliditydate": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 74,
+                        "name": "emattrpricevaliditydate",
+                        "header": "Price Validity Date",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrspirspiritemstatus": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 75,
+                        "name": "emattrspirspiritemstatus",
+                        "header": "Status",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      },
+                      "emattrcomments": {
+                        "filterable": false,
+                        "visible": true,
+                        "editable": false,
+                        "displaySequence": 76,
+                        "name": "emattrcomments",
+                        "header": "Comments",
+                        "readOnly": true,
+                        "sortable": true,
+                        "isRelatedEntityAttribute": true
+                      }
+                    },
+                    "pageRangeVisible": true
+                  }
                 }
               }
             }

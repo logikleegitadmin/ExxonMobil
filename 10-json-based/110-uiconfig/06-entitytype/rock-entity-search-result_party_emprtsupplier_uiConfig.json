@@ -10,13 +10,9 @@
       "name": "rock-entity-search-result_party_emprtsupplier",
       "type": "uiConfig",
       "properties": {
-        "buildVersion": "1.138.0.2039",
-        "createdService": "configurationManageService",
-        "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-10-22T06:29:53.362-0500",
-        "modifiedDate": "2026-10-22T06:29:53.362-0500"
+        "modifiedDate": "2026-12-15T07:24:06.233-0600"
       },
       "data": {
         "contexts": [
@@ -82,8 +78,19 @@
                         "displaySequence": 2
                       },
                       "typeExternalName": {
-                        "visible": true,
+                        "visible": false,
                         "displaySequence": 1
+                      },
+                      "id": {
+                        "visible": false
+                      },
+                      "grmprocessstate": {
+                        "name": "grmprocessstate",
+                        "header": "GRPM Process State",
+                        "displaySequence": 16,
+                        "visible": false,
+                        "sortable": true,
+                        "editable": false
                       }
                     }
                   },

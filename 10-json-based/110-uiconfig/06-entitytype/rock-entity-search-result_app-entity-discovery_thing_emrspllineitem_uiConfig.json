@@ -1,0 +1,156 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result_app-entity-discovery_thing_emrspllineitem_uiConfig",
+      "name": "rock-entity-search-result_app-entity-discovery_thing_emrspllineitem",
+      "type": "uiConfig",
+      "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-12-11T04:03:07.499-0600",
+        "modifiedDate": "2026-12-11T04:03:07.499-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "app": "app-entity-discovery",
+              "component": "rock-entity-search-result",
+              "domain": "thing",
+              "entityType": "emrspllineitem"
+            },
+            "jsonData": {
+              "config": {
+                "gridConfig": {
+                  "itemConfig": {
+                    "fields": {
+                      "emattroemname": {
+                        "name": "emattroemname",
+                        "header": "OEM Name",
+                        "displaySequence": 15,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false,
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattroemmodel": {
+                        "name": "emattroemmodel",
+                        "header": "OEM Model #",
+                        "displaySequence": 25,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": true
+                      },
+                      "emattrsuppliertag": {
+                        "name": "emattrsuppliertag",
+                        "header": "Supplier Tag",
+                        "displaySequence": 25,
+                        "visible": false,
+                        "sortable": true
+                      },
+                      "emattrsupplier": {
+                        "visible": true
+                      },
+                      "emattrpricevaliditydate": {
+                        "visible": false
+                      },
+                      "emattrsupplierpn": {
+                        "name": "emattrsupplierpn",
+                        "header": "Supplier P/N",
+                        "displaySequence": 30,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrcomments": {
+                        "displaySequence": 45
+                      },
+                      "emattrmmnumber": {
+                        "name": "emattrmmnumber",
+                        "header": "MM Number",
+                        "displaySequence": 20,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false
+                      },
+                      "emattrno": {
+                        "name": "emattrno",
+                        "header": "No",
+                        "displaySequence": 10,
+                        "visible": true,
+                        "sortable": true,
+                        "editable": false,
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "emattrproject": {
+                        "displaySequence": 12
+                      },
+                      "emattrrspl": {
+                        "name": "emattrrspl",
+                        "header": "RSPLs",
+                        "displaySequence": 27,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattrinstalledqty": {
+                        "name": "emattrinstalledqty",
+                        "header": "Instl Qty",
+                        "displaySequence": 27,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattruom": {
+                        "name": "emattruom",
+                        "header": "UOM",
+                        "displaySequence": 28,
+                        "visible": true,
+                        "sortable": true
+                      },
+                      "emattroempartshorttextdescription": {
+                        "header": "Short Desc"
+                      },
+                      "emattrequipmentpo": {
+                        "name": "emattrequipmentpo",
+                        "header": "Equipment PO",
+                        "displaySequence": 25,
+                        "visible": true,
+                        "sortable": true
+                      }
+                    }
+                  },
+                  "viewConfig": {
+                    "toolbarConfig": {
+                      "buttonItems": {
+                        "basic": {
+                          "buttons": {
+                            "save": {
+                              "visible": true
+                            },
+                            "refresh": {
+                              "visible": true
+                            },
+                            "revert": {
+                              "visible": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "readOnly": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

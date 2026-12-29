@@ -1,0 +1,59 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-business-actions_emprtdraftsupplier_systemadmin_uiConfig",
+      "name": "rock-business-actions_emprtdraftsupplier_systemadmin",
+      "type": "uiConfig",
+      "properties": {
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedDate": "2026-12-18T06:09:43.229-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "component": "rock-business-actions",
+              "entityType": "emprtdraftsupplier",
+              "role": "systemadmin"
+            },
+            "jsonData": {
+              "config": {
+                "actionGroups": {
+                  "arm": {
+                    "visible": false
+                  },
+                  "assignments": {
+                    "visible": false
+                  },
+                  "basic": {
+                    "visible": false
+                  },
+                  "reviews": {
+                    "actions": {
+                      "bulkprocessing": {
+                        "visible": true
+                      }
+                    }
+                  },
+                  "apps": {
+                    "actions": {
+                      "PluginSdldGeneration": {
+                        "visible": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

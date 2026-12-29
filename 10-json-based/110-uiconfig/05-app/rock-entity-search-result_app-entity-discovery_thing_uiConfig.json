@@ -1,0 +1,114 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result_app-entity-discovery_thing_uiConfig",
+      "name": "rock-entity-search-result_app-entity-discovery_thing",
+      "type": "uiConfig",
+      "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-11-17T04:24:12.143-0600",
+        "modifiedDate": "2026-11-17T04:24:12.143-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "app": "app-entity-discovery",
+              "component": "rock-entity-search-result",
+              "domain": "thing"
+            },
+            "jsonData": {
+              "config": {
+                "gridConfig": {
+                  "itemConfig": {
+                    "sort": {
+                      "default": [
+                        {
+                          "field": "emattrcreateddate",
+                          "sortType": "desc"
+                        }
+                      ]
+                    },
+                    "fields": {
+                      "viewassets": {
+                        "visible": false
+                      },
+                      "typeExternalName": {
+                        "visible": true,
+                        "displaySequence": 10
+                      },
+                      "id": {
+                        "visible": false,
+                        "linkTemplate": "entity-manage?id={id}&type={type}"
+                      },
+                      "thumbnail": {
+                        "visible": false
+                      },
+                      "name": {
+                        "visible": false,
+                        "displaySequence": 25,
+                        "header": "Identifier",
+                        "linkTemplate": "entity-manage?id={id}&type={type}",
+                        "sortable": true
+                      },
+                      "emattrequipmenttag": {
+                        "visible": false
+                      },
+                      "emattrequipmentpo": {
+                        "visible": false
+                      },
+                      "emattrsupplier": {},
+                      "emattrstatus": {
+                        "visible": false
+                      },
+                      "emattrdescription": {
+                        "displaySequence": 35,
+                        "editable": true
+                      },
+                      "emattrproject": {
+                        "linkTemplate": "entity-manage?id={id}&type={type}",
+                        "displaySequence": 10
+                      },
+                      "emattrsubproject": {
+                        "displaySequence": 15
+                      }
+                    }
+                  },
+                  "viewConfig": {
+                    "toolbarConfig": {
+                      "buttonItems": {
+                        "basic": {
+                          "buttons": {
+                            "save": {
+                              "visible": true
+                            },
+                            "refresh": {
+                              "visible": true
+                            },
+                            "revert": {
+                              "visible": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "readOnly": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

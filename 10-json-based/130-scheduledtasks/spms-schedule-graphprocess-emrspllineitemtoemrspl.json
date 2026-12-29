@@ -112,7 +112,7 @@
                                 "x-rdp-authtoken": "vA/BnGa6ue5oCdgxaogJRvxDy7dAudrs3qstHYJNBUE=",
                                 "x-rdp-tenantId": "{{TENANT}}"
                             },
-                            "intervalInMins": 2
+                            "intervalInMins": 1
                         }
                     }
                 }

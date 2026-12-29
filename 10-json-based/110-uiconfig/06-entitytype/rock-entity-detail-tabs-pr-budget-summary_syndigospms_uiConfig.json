@@ -1,0 +1,55 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-detail-tabs-pr-budget-summary_syndigospms_uiConfig",
+      "name": "rock-entity-detail-tabs-pr-budget-summary_syndigospms",
+      "type": "uiConfig",
+      "properties": {
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "_UNASSIGNED",
+        "modifiedDate": "2026-12-09T01:02:36.552-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "addOnApp": "syndigospms",
+              "component": "rock-entity-detail-tabs",
+              "domain": "thing",
+              "entityType": "empr"
+            },
+            "jsonData": {
+              "config": {
+                "scrollable": true,
+                "fitContainer": false,
+                "maxAllowedTabs": 10,
+                "tabItems": {
+                  "syndigospms-pr-budget-summary": {
+                    "name": "syndigospms-pr-budget-summary",
+                    "title": "Budget Summary",
+                    "selected": false,
+                    "enableDropdownMenu": false,
+                    "visible": true,
+                    "displaySequence": 80,
+                    "component": {
+                      "name": "syndigospms-pr-budget-summary",
+                      "path": "/plugin-src/syndigospms/elements/syndigospms-pr-budget-summary/syndigospms-pr-budget-summary.js",
+                      "properties": {
+                        "view-mode": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -15,8 +15,8 @@
         "createdBy": "spms.systemadmin@syndigo.com_user",
         "modifiedService": "configurationManageService",
         "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-11-03T06:39:47.725-0600",
-        "modifiedDate": "2026-11-03T06:39:47.725-0600"
+        "createdDate": "2026-12-24T01:14:16.122-0600",
+        "modifiedDate": "2026-12-24T01:14:16.122-0600"
       },
       "data": {
         "contexts": [
@@ -32,16 +32,14 @@
                   "pageSize": 10,
                   "relationships": [
                     {
-                      "relationshipName": "emrelrelatedbom",
-                      "treeNodeTitle": "attribute:emattrmaterilbomnumber"
-                    },
-                    {
-                      "relationshipName": "emrelbelongstoequipmenttag",
-                      "treeNodeTitle": "attribute:emattrplantiteminfo"
-                    },
-                    {
-                      "relationshipName": "emrelassociatedsupplier",
-                      "treeNodeTitle": "attribute:prtattrsuppliername"
+                      "relationshipName": "emrelrelatedrspls",
+                      "treeNodeTitle": "attribute:emattrrspl",
+                      "relationships": [
+                        {
+                          "relationshipName": "emrelhasrsplitems",
+                          "treeNodeTitle": "attribute:emattrno"
+                        }
+                      ]
                     }
                   ]
                 }

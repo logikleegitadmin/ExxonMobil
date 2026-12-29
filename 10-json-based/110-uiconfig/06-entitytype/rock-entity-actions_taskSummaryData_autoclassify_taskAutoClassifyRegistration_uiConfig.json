@@ -10,13 +10,12 @@
       "name": "rock-entity-actions_taskSummaryData_autoclassify_taskAutoClassifyRegistration",
       "type": "uiConfig",
       "properties": {
-        "buildVersion": "1.138.0.2039",
         "createdService": "configurationManageService",
-        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "createdBy": "system_user",
         "modifiedService": "configurationManageService",
-        "modifiedBy": "spms.systemadmin@syndigo.com_user",
-        "createdDate": "2026-10-22T06:29:53.207-0500",
-        "modifiedDate": "2026-10-22T06:29:53.207-0500"
+        "modifiedBy": "system_user",
+        "createdDate": "2026-12-14T21:45:28.526-0600",
+        "modifiedDate": "2026-12-14T21:45:28.526-0600"
       },
       "data": {
         "contexts": [

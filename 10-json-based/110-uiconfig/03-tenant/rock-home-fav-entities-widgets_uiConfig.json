@@ -1,0 +1,223 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-home-fav-entities-widgets_uiConfig",
+      "name": "rock-home-widgets",
+      "type": "uiConfig",
+      "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-12-24T01:42:43.989-0600",
+        "modifiedDate": "2026-12-24T01:42:43.989-0600"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "component": "rock-home-widgets"
+            },
+            "jsonData": {
+              "config": {
+                "widgetRow": 24,
+                "widgets": {
+                  "rock-my-todos": {
+                    "config": {
+                      "heading": "My To-Do's",
+                      "position-x": 0,
+                      "position-y": 0,
+                      "height": 5,
+                      "width": 6
+                    },
+                    "visible": true
+                  },
+                  "rock-saved-searches": {
+                    "config": {
+                      "heading": "Saved Searches",
+                      "position-x": 6,
+                      "position-y": 0,
+                      "height": 5,
+                      "width": 6
+                    },
+                    "visible": true
+                  },
+                  "plugin-show-favorite-entities": {
+                    "nonMaximizable": false,
+                    "visible": true,
+                    "nonClosable": true,
+                    "name": "plugin-show-favorite-entities",
+                    "nonDraggable": false,
+                    "config": {
+                      "component": {
+                        "path": "/plugin-src/favorite-entity/elements/plugin-show-favorite-entities/plugin-show-favorite-entities.js",
+                        "name": "plugin-show-favorite-entities",
+                        "properties": {
+                          "view-mode": true
+                        }
+                      },
+                      "iconButtons": {
+                        "refresh": {
+                          "name": "refresh",
+                          "icon": "pebble-icon:refresh",
+                          "label": "Refresh",
+                          "showInMoreActions": false
+                        }
+                      },
+                      "position-x": 0,
+                      "position-y": 5,
+                      "width": 6,
+                      "height": 5,
+                      "heading": "Favorite Entities",
+                      "headerIcon": "pebble-icon:eye"
+                    }
+                  },
+                  "rock-business-conditions-summary": {
+                    "config": {
+                      "heading": "Business Conditions",
+                      "position-x": 6,
+                      "position-y": 5,
+                      "height": 5,
+                      "width": 6
+                    },
+                    "visible": true
+                  },
+                  "rock-analytics-widget1": {
+                    "visible": true,
+                    "nonMaximizable": false,
+                    "nonClosable": true,
+                    "name": "rock-analytics-widget1",
+                    "nonDraggable": false,
+                    "config": {
+                      "component": {
+                        "path": "/src/elements/rock-analytics-widget/rock-analytics-widget.html",
+                        "name": "rock-analytics-widget",
+                        "properties": {
+                          "url-path": "?widgetId={{TENANT}}-456c73b9-867b-4191-880c-851cd31239bb",
+                          "timeout": 30000,
+                          "url": "/extdashboard"
+                        }
+                      },
+                      "position-x": 0,
+                      "iconButtons": {
+                        "refresh": {
+                          "name": "refresh",
+                          "icon": "pebble-icon:refresh",
+                          "showInMoreActions": false
+                        }
+                      },
+                      "heading": "PR's Status Summary",
+                      "position-y": 10,
+                      "width": 6,
+                      "headerIcon": "pebble-icon:integration",
+                      "height": 7
+                    }
+                  },
+                  "rock-analytics-widget2": {
+                    "visible": true,
+                    "nonMaximizable": false,
+                    "nonClosable": true,
+                    "name": "rock-analytics-widget2",
+                    "nonDraggable": false,
+                    "config": {
+                      "component": {
+                        "path": "/src/elements/rock-analytics-widget/rock-analytics-widget.html",
+                        "name": "rock-analytics-widget",
+                        "properties": {
+                          "url-path": "?widgetId={{TENANT}}-27e217a1-8e3c-4036-a1fb-9a20f2f4c1e0",
+                          "timeout": 30000,
+                          "url": "/extdashboard"
+                        }
+                      },
+                      "position-x": 6,
+                      "iconButtons": {
+                        "refresh": {
+                          "name": "refresh",
+                          "icon": "pebble-icon:refresh",
+                          "showInMoreActions": false
+                        }
+                      },
+                      "heading": "PR Line Item's Summary",
+                      "position-y": 10,
+                      "width": 6,
+                      "headerIcon": "pebble-icon:integration",
+                      "height": 7
+                    }
+                  },
+                  "rock-analytics-widget3": {
+                    "visible": true,
+                    "nonMaximizable": false,
+                    "nonClosable": true,
+                    "name": "rock-analytics-widget3",
+                    "nonDraggable": false,
+                    "config": {
+                      "component": {
+                        "path": "/src/elements/rock-analytics-widget/rock-analytics-widget.html",
+                        "name": "rock-analytics-widget",
+                        "properties": {
+                          "url-path": "?widgetId={{TENANT}}-3c6e275f-b1ae-4aec-ae8c-17ae86feaa33",
+                          "timeout": 30000,
+                          "url": "/extdashboard"
+                        }
+                      },
+                      "position-x": 0,
+                      "iconButtons": {
+                        "refresh": {
+                          "name": "refresh",
+                          "icon": "pebble-icon:refresh",
+                          "showInMoreActions": false
+                        }
+                      },
+                      "heading": "Spares Summary",
+                      "position-y": 17,
+                      "width": 6,
+                      "headerIcon": "pebble-icon:integration",
+                      "height": 7
+                    }
+                  },
+                  "rock-analytics-widget4": {
+                    "visible": true,
+                    "nonMaximizable": false,
+                    "nonClosable": true,
+                    "name": "rock-analytics-widget4",
+                    "nonDraggable": false,
+                    "config": {
+                      "component": {
+                        "path": "/src/elements/rock-analytics-widget/rock-analytics-widget.html",
+                        "name": "rock-analytics-widget",
+                        "properties": {
+                          "url-path": "?widgetId={{TENANT}}-291d7519-7ec2-49b6-a02b-e3a02b597609",
+                          "timeout": 30000,
+                          "url": "/extdashboard"
+                        }
+                      },
+                      "position-x": 6,
+                      "iconButtons": {
+                        "refresh": {
+                          "name": "refresh",
+                          "icon": "pebble-icon:refresh",
+                          "showInMoreActions": false
+                        }
+                      },
+                      "heading": "Equipments with Spares Vs No Spares by Criticality",
+                      "position-y": 17,
+                      "width": 6,
+                      "headerIcon": "pebble-icon:integration",
+                      "height": 7
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

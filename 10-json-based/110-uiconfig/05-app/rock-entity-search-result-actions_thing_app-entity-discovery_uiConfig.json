@@ -1,0 +1,61 @@
+{
+  "metaInfo": {
+    "dataIndex": "config",
+    "collectionName": "configObjects",
+    "responseObjectName": "response"
+  },
+  "configObjects": [
+    {
+      "id": "rock-entity-search-result-actions_thing_app-entity-discovery_uiConfig",
+      "name": "rock-entity-search-result-actions_thing_app-entity-discovery",
+      "type": "uiConfig",
+      "properties": {
+        "buildVersion": "1.138.0.2039",
+        "createdService": "configurationManageService",
+        "createdBy": "spms.systemadmin@syndigo.com_user",
+        "modifiedService": "configurationManageService",
+        "modifiedBy": "spms.systemadmin@syndigo.com_user",
+        "createdDate": "2026-10-22T06:29:53.190-0500",
+        "modifiedDate": "2026-10-22T06:29:53.190-0500"
+      },
+      "data": {
+        "contexts": [
+          {
+            "context": {
+              "app": "app-entity-discovery",
+              "component": "rock-entity-search-result-actions",
+              "domain": "thing"
+            },
+            "jsonData": {
+              "config": {
+                "toolbarConfig": {
+                  "buttonItems": {
+                    "basic": {
+                      "buttons": {
+                        "download": {
+                          "visible": true
+                        },
+                        "upload": {
+                          "visible": true
+                        },
+                        "bulkedit": {
+                          "visible": true
+                        },
+                        "bulkdelete": {
+                          "visible": true
+                        },
+                        "matchandmerge": {
+                          "visible": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
